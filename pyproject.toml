@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ask_ai_cli"
+version = "1.0.0"
+description = "A simple Python CLI for asking AI"
+dependencies = [
+    "openai",
+]
+
+[project.scripts]
+ask_ai = "ask_ai_cli.main:main"

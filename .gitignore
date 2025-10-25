@@ -1,0 +1,95 @@
+# === Python ===
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# PyInstaller
+# (Usually created by pyinstaller to store build artifacts)
+*.manifest
+*.spec
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# VS Code and JetBrains IDEs
+.vscode/
+.idea/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local settings
+*.env
+*.ini
+*.cfg
+
+# === Optional extras ===
+# If using Poetry or setuptools build cache
+poetry.lock
+__pypackages__/
+
+# If using pytest
+.cache/
+pytest_cache/
+
+# If using notebooks
+.ipynb_checkpoints/
+
+# If using coverage
+htmlcov/
+
+# If using CLI test outputs
+tmp/
+logs/
+
+# === Custom ===
+# Ignore your CLI binary if you build one
+ask_ai
